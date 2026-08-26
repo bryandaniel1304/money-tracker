@@ -1,0 +1,9 @@
+{
+  "project_id": "",
+  "functions": [
+    "parse-transaction",
+    "categorize-transaction",
+    "financial-assistant",
+    "generate-insights"
+  ]
+}
